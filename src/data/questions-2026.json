@@ -1,0 +1,352 @@
+[
+    {
+        "id": 1,
+        "theme": "Logement",
+        "question": "Faut-il plafonner les loyers privés à Rennes ?",
+        "info": {
+            "contexte": "Rennes connaît une tension locative importante avec hausse des loyers.",
+            "si_oui": "Les loyers pourraient être limités à un maximum selon critères municipaux.",
+            "si_non": "Les loyers resteraient fixés librement par le marché dans le cadre légal national."
+        }
+    },
+    {
+        "id": 2,
+        "theme": "Logement",
+        "question": "Faut-il réquisitionner les logements vacants ?",
+        "info": {
+            "contexte": "Certains logements restent inoccupés alors que la demande est forte.",
+            "si_oui": "Des logements vacants pourraient être temporairement mobilisés pour loger des ménages.",
+            "si_non": "La mobilisation des logements dépendrait uniquement de démarches volontaires des propriétaires."
+        }
+    },
+    {
+        "id": 3,
+        "theme": "Logement",
+        "question": "Faut-il augmenter fortement la part de logements sociaux ?",
+        "info": {
+            "contexte": "La part de logements sociaux à Rennes dépasse déjà le seuil légal national.",
+            "si_oui": "De nouveaux programmes pourraient augmenter cette proportion.",
+            "si_non": "La politique actuelle serait maintenue sans accélération spécifique."
+        }
+    },
+    {
+        "id": 4,
+        "theme": "Logement",
+        "question": "Faut-il encadrer davantage les locations type Airbnb ?",
+        "info": {
+            "contexte": "Les locations de courte durée peuvent réduire l’offre locative classique.",
+            "si_oui": "Des restrictions plus fortes pourraient limiter leur nombre ou leur durée.",
+            "si_non": "Le cadre actuel resterait inchangé."
+        }
+    },
+    {
+        "id": 5,
+        "theme": "Sécurité",
+        "question": "Faut-il augmenter les effectifs de police municipale ?",
+        "info": {
+            "contexte": "La sécurité municipale relève en partie des décisions locales.",
+            "si_oui": "Les effectifs pourraient être renforcés pour accroître la présence sur le terrain.",
+            "si_non": "Les effectifs actuels seraient maintenus."
+        }
+    },
+    {
+        "id": 6,
+        "theme": "Sécurité",
+        "question": "Faut-il étendre la vidéoprotection ?",
+        "info": {
+            "contexte": "Des caméras sont déjà présentes dans certains quartiers.",
+            "si_oui": "De nouvelles zones pourraient être équipées.",
+            "si_non": "Le périmètre actuel resterait identique."
+        }
+    },
+    {
+        "id": 7,
+        "theme": "Sécurité",
+        "question": "Faut-il autoriser l’armement de la police municipale ?",
+        "info": {
+            "contexte": "Certaines communes françaises ont choisi d’armer leur police municipale.",
+            "si_oui": "Les agents pourraient être équipés d’armes à feu selon la réglementation.",
+            "si_non": "La police municipale resterait non armée."
+        }
+    },
+    {
+        "id": 8,
+        "theme": "Mobilité",
+        "question": "Faut-il réduire la place de la voiture en centre-ville ?",
+        "info": {
+            "contexte": "La mobilité urbaine fait l’objet de débats entre accessibilité et écologie.",
+            "si_oui": "Certaines zones pourraient devenir plus piétonnes ou restreintes aux voitures.",
+            "si_non": "L’organisation actuelle de circulation serait maintenue."
+        }
+    },
+    {
+        "id": 9,
+        "theme": "Mobilité",
+        "question": "Faut-il instaurer la gratuité des transports pour certaines catégories ?",
+        "info": {
+            "contexte": "Certaines villes ont instauré une gratuité partielle.",
+            "si_oui": "Certains publics pourraient bénéficier de transports sans coût direct.",
+            "si_non": "La tarification actuelle resterait en vigueur."
+        }
+    },
+    {
+        "id": 10,
+        "theme": "Mobilité",
+        "question": "Faut-il développer massivement les pistes cyclables ?",
+        "info": {
+            "contexte": "Le réseau cyclable rennais s’est développé ces dernières années.",
+            "si_oui": "De nouveaux aménagements pourraient accélérer cette dynamique.",
+            "si_non": "Le rythme actuel serait maintenu."
+        }
+    },
+    {
+        "id": 11,
+        "theme": "Écologie",
+        "question": "Faut-il accélérer la rénovation énergétique des bâtiments ?",
+        "info": {
+            "contexte": "Les bâtiments représentent une part importante des émissions.",
+            "si_oui": "La ville pourrait investir davantage dans l’isolation.",
+            "si_non": "Les politiques actuelles seraient poursuivies sans intensification."
+        }
+    },
+    {
+        "id": 12,
+        "theme": "Écologie",
+        "question": "Faut-il limiter fortement les nouvelles constructions sur zones naturelles ?",
+        "info": {
+            "contexte": "L’expansion urbaine peut menacer les espaces naturels.",
+            "si_oui": "Les nouvelles constructions pourraient être restreintes sur certains terrains.",
+            "si_non": "L’urbanisation suivrait les plans actuels."
+        }
+    },
+    {
+        "id": 13,
+        "theme": "Écologie",
+        "question": "Faut-il créer davantage de zones piétonnes ?",
+        "info": {
+            "contexte": "Les zones piétonnes visent à réduire trafic et nuisances.",
+            "si_oui": "Le centre-ville pourrait s’élargir en espaces sans voiture.",
+            "si_non": "Le périmètre actuel serait conservé."
+        }
+    },
+    {
+        "id": 14,
+        "theme": "Culture",
+        "question": "Faut-il augmenter le budget culturel municipal ?",
+        "info": {
+            "contexte": "La culture représente une part importante de l'identité rennaise.",
+            "si_oui": "Des subventions ou événements supplémentaires pourraient être financés.",
+            "si_non": "Les niveaux actuels seraient maintenus."
+        }
+    },
+    {
+        "id": 15,
+        "theme": "Culture",
+        "question": "Faut-il soutenir davantage les tiers-lieux et espaces participatifs ?",
+        "info": {
+            "contexte": "Les tiers-lieux regroupent activités culturelles et sociales.",
+            "si_oui": "La ville pourrait faciliter leur développement via subventions ou espaces.",
+            "si_non": "Le soutien resterait au niveau actuel."
+        }
+    },
+    {
+        "id": 16,
+        "theme": "Gouvernance",
+        "question": "Faut-il augmenter la part du budget participatif ?",
+        "info": {
+            "contexte": "Une partie du budget est déjà soumise au vote des habitants.",
+            "si_oui": "Cette part pourrait augmenter.",
+            "si_non": "Le mécanisme resterait inchangé."
+        }
+    },
+    {
+        "id": 17,
+        "theme": "Gouvernance",
+        "question": "Faut-il créer des référendums locaux réguliers ?",
+        "info": {
+            "contexte": "La consultation citoyenne peut prendre différentes formes.",
+            "si_oui": "Des votes locaux réguliers pourraient être instaurés.",
+            "si_non": "La démocratie locale continuerait via les dispositifs existants."
+        }
+    },
+    {
+        "id": 18,
+        "theme": "Social",
+        "question": "Faut-il renforcer les aides municipales pour les étudiants ?",
+        "info": {
+            "contexte": "Rennes accueille une importante population étudiante.",
+            "si_oui": "Des dispositifs municipaux supplémentaires pourraient être créés.",
+            "si_non": "Les aides actuelles seraient maintenues."
+        }
+    },
+    {
+        "id": 19,
+        "theme": "Social",
+        "question": "Faut-il conditionner certaines aides sociales à des critères stricts ?",
+        "info": {
+            "contexte": "Les critères d’attribution peuvent varier selon les choix politiques.",
+            "si_oui": "Des conditions supplémentaires pourraient être instaurées.",
+            "si_non": "Les critères actuels resteraient en place."
+        }
+    },
+    {
+        "id": 20,
+        "theme": "Économie",
+        "question": "Faut-il augmenter la fiscalité locale pour financer des services publics ?",
+        "info": {
+            "contexte": "Les recettes municipales proviennent notamment des impôts locaux.",
+            "si_oui": "Les ressources budgétaires pourraient augmenter pour financer des projets.",
+            "si_non": "Les taux actuels seraient maintenus."
+        }
+    },
+    {
+        "id": 21,
+        "theme": "Urbanisme",
+        "question": "Faut-il favoriser la densification urbaine (hauteur) plutôt que l'étalement ?",
+        "info": {
+            "contexte": "Le manque de foncier oblige à choisir entre construire plus haut ou plus loin.",
+            "si_oui": "Certains quartiers pourraient voir apparaître des bâtiments plus élevés.",
+            "si_non": "Le modèle actuel de densité serait préservé."
+        }
+    },
+    {
+        "id": 22,
+        "theme": "Urbanisme",
+        "question": "Faut-il transformer davantage de parkings de surface en espaces verts ?",
+        "info": {
+            "contexte": "Le stationnement de surface occupe des sols qui pourraient être désimperméabilisés.",
+            "si_oui": "Des places de stationnement seraient supprimées au profit de la végétation.",
+            "si_non": "L'équilibre actuel entre stationnement et espaces verts serait maintenu."
+        }
+    },
+    {
+        "id": 23,
+        "theme": "Éducation",
+        "question": "Faut-il généraliser les menus 100% végétariens dans les cantines ?",
+        "info": {
+            "contexte": "L'alimentation en restauration scolaire impacte l'empreinte carbone et la santé.",
+            "si_oui": "La viande et le poisson disparaitraient des menus scolaires.",
+            "si_non": "L'option végétarienne resterait un choix ou une alternative ponctuelle."
+        }
+    },
+    {
+        "id": 24,
+        "theme": "Éducation",
+        "question": "Faut-il augmenter le budget pour la sécurisation des abords des écoles ?",
+        "info": {
+            "contexte": "La sécurité des enfants aux heures de pointe est une préoccupation des parents.",
+            "si_oui": "Des aménagements physiques (bornes, élargissement) seraient financés.",
+            "si_non": "La sécurisation reposerait sur les dispositifs actuels."
+        }
+    },
+    {
+        "id": 25,
+        "theme": "Économie",
+        "question": "Faut-il instaurer une préférence locale pour les marchés publics municipaux ?",
+        "info": {
+            "contexte": "La ville achète de nombreux services et biens chaque année.",
+            "si_oui": "Les entreprises rennaises ou locales seraient favorisées dans les appels d'offres.",
+            "si_non": "Les règles de concurrence standard continueraient de s'appliquer."
+        }
+    },
+    {
+        "id": 26,
+        "theme": "Économie",
+        "question": "Faut-il créer une monnaie locale gérée par la municipalité ?",
+        "info": {
+            "contexte": "Les monnaies locales visent à dynamiser le commerce de proximité.",
+            "si_oui": "Un système de paiement local complémentaire serait soutenu par la ville.",
+            "si_non": "L'euro resterait l'unique monnaie utilisée dans les échanges locaux."
+        }
+    },
+    {
+        "id": 27,
+        "theme": "Cadre de vie",
+        "question": "Faut-il interdire la publicité numérique lumineuse dans les rues ?",
+        "info": {
+            "contexte": "Les écrans publicitaires consomment de l'énergie et génèrent une pollution visuelle.",
+            "si_oui": "Les écrans seraient progressivement retirés de l'espace public.",
+            "si_non": "Le cadre actuel d'affichage publicitaire serait conservé."
+        }
+    },
+    {
+        "id": 28,
+        "theme": "Cadre de vie",
+        "question": "Faut-il renforcer la lutte contre les nuisances sonores nocturnes ?",
+        "info": {
+            "contexte": "La cohabitation entre vie nocturne et sommeil des résidents est parfois difficile.",
+            "si_oui": "Des contrôles plus fréquents et des sanctions pourraient être instaurés.",
+            "si_non": "L'équilibre actuel entre animation et calme serait maintenu."
+        }
+    },
+    {
+        "id": 29,
+        "theme": "Urbanisme",
+        "question": "Faut-il accélérer la transformation de la rocade en boulevard urbain ?",
+        "info": {
+            "contexte": "La rocade de Rennes est un axe majeur de transit et de pollution.",
+            "si_oui": "Le trafic de transit serait limité au profit des transports en commun et du paysage.",
+            "si_non": "La fonction actuelle de voie rapide de la rocade serait préservée."
+        }
+    },
+    {
+        "id": 30,
+        "theme": "Éducation",
+        "question": "Faut-il créer des bourses municipales spécifiques pour les lycéens ?",
+        "info": {
+            "contexte": "L'accès aux études supérieures et la réussite au lycée impliquent des coûts pour les familles.",
+            "si_oui": "Une aide financière directe serait attribuée sous conditions de ressources.",
+            "si_non": "L'accompagnement reposerait uniquement sur les bourses nationales."
+        }
+    },
+    {
+        "id": 31,
+        "theme": "Gouvernance",
+        "question": "Faut-il abaisser le droit de vote aux élections locales à 16 ans ?",
+        "info": {
+            "contexte": "L'implication des jeunes dans la vie locale est un enjeu démocratique.",
+            "si_oui": "La municipalité plaiderait ou expérimenterait le vote pour les 16-18 ans.",
+            "si_non": "L'âge légal du droit de vote resterait fixé à 18 ans."
+        }
+    },
+    {
+        "id": 32,
+        "theme": "Culture",
+        "question": "Faut-il rendre l'accès aux musées municipaux gratuit pour tous ?",
+        "info": {
+            "contexte": "Rennes possède plusieurs musées majeurs dont l'accès est payant pour certains.",
+            "si_oui": "L'entrée serait gratuite sans distinction d'âge ou de ressources.",
+            "si_non": "La politique tarifaire actuelle serait maintenue."
+        }
+    },
+    {
+        "id": 33,
+        "theme": "Social",
+        "question": "Faut-il créer un restaurant municipal à bas coût pour les précaires ?",
+        "info": {
+            "contexte": "L'insécurité alimentaire touche une partie croissante de la population.",
+            "si_oui": "Un établissement géré par la ville proposerait des repas complets à prix social.",
+            "si_non": "Le soutien passerait par les dispositifs d'aide alimentaire existants."
+        }
+    },
+    {
+        "id": 34,
+        "theme": "Cadre de vie",
+        "question": "Faut-il augmenter le nombre de toilettes publiques gratuites ?",
+        "info": {
+            "contexte": "L'accessibilité de l'espace public passe par des services de base suffisants.",
+            "si_oui": "De nouveaux équipements automatiques et entretenus seraient installés.",
+            "si_non": "Le parc actuel de sanitaires publics resterait identique."
+        }
+    },
+    {
+        "id": 35,
+        "theme": "Écologie",
+        "question": "Faut-il interdire les chauffages de terrasse sur le domaine public ?",
+        "info": {
+            "contexte": "Le chauffage extérieur des cafés et restaurants est énergivore.",
+            "si_oui": "Les commerces ne pourraient plus chauffer leurs terrasses extérieures.",
+            "si_non": "L'usage des braséros ou parasols chauffants resterait autorisé."
+        }
+    }
+]
