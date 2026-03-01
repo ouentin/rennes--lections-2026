@@ -3,8 +3,8 @@ import { rankCandidates } from '../utils/scoring';
 import CandidateTable from './CandidateTable';
 import RadarChart from './RadarChart';
 
-const Results = ({ questions, userAnswers, candidates, onReset, isPartial }) => {
-    const ranked = rankCandidates(userAnswers, candidates);
+const Results = ({ questions, userAnswers, weights, candidates, onReset, isPartial }) => {
+    const ranked = rankCandidates(userAnswers, candidates, weights);
     const count = Object.keys(userAnswers).length;
 
     return (
@@ -53,7 +53,7 @@ const Results = ({ questions, userAnswers, candidates, onReset, isPartial }) => 
                     <h2>Détail des positions</h2>
                     <p>Comparaison de vos {count} réponses avec les positions officielles des candidats.</p>
                     <div className="results-table-container">
-                        <CandidateTable questions={questions} userAnswers={userAnswers} candidates={candidates} />
+                        <CandidateTable questions={questions} userAnswers={userAnswers} weights={weights} candidates={ranked} />
                     </div>
                 </div>
             )}

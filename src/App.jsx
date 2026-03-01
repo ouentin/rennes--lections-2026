@@ -6,6 +6,7 @@ import { prepareQuestionPool } from './utils/selection';
 import Intro from './components/Intro';
 import Questionnaire from './components/Questionnaire';
 import Results from './components/Results';
+import Transparency from './components/Transparency';
 
 function App() {
   const [step, setStep] = useState('intro'); // 'intro', 'main'
@@ -13,6 +14,7 @@ function App() {
   const [questionPool, setQuestionPool] = useState([]);
   const [currentIdx, setCurrentIdx] = useState(0);
   const [userAnswers, setUserAnswers] = useState({});
+  const [weights, setWeights] = useState({});
 
   // Initialiser le pool de questions au démarrage
   useEffect(() => {
@@ -27,8 +29,9 @@ function App() {
     setActiveTab('quiz');
   };
 
-  const handleAnswer = (questionId, value) => {
+  const handleAnswer = (questionId, value, weight = 1) => {
     setUserAnswers(prev => ({ ...prev, [questionId]: value }));
+    setWeights(prev => ({ ...prev, [questionId]: weight }));
     if (currentIdx < questionPool.length - 1) {
       setCurrentIdx(prev => prev + 1);
     } else {
@@ -38,61 +41,76 @@ function App() {
 
   const handleReset = () => {
     setUserAnswers({});
+    setWeights({});
     setCurrentIdx(0);
     setQuestionPool(prepareQuestionPool(questionsData));
     setStep('intro');
   };
 
-  if (step === 'intro') {
-    return (
-      <div className="container">
-        <Intro onStart={handleStart} />
-        <footer className="footer">
-          <p>Application locale Rennes 2026 - Plateforme neutre et transparente</p>
-        </footer>
-      </div>
-    );
-  }
-
   return (
     <div className="container">
-      <nav className="tabs">
-        <button
-          className={activeTab === 'quiz' ? 'active' : ''}
-          onClick={() => setActiveTab('quiz')}
-        >
-          Questionnaire
-        </button>
-        <button
-          className={activeTab === 'results' ? 'active' : ''}
-          onClick={() => setActiveTab('results')}
-        >
-          Résultats ({Object.keys(userAnswers).length})
-        </button>
-      </nav>
+      <header className="app-header">
+        <div className="title-line-1">Rennes 2026</div>
+        <div className="title-line-2">Pour qui voter ?</div>
+      </header>
 
-      <main>
-        {activeTab === 'quiz' && questionPool.length > 0 && (
-          <Questionnaire
-            question={questionPool[currentIdx]}
-            onAnswer={handleAnswer}
-            onViewResults={() => setActiveTab('results')}
-            progress={`${currentIdx + 1} / ${questionPool.length}`}
-          />
-        )}
-        {activeTab === 'results' && (
-          <Results
-            questions={questionPool.slice(0, currentIdx + (Object.keys(userAnswers).length > currentIdx ? 1 : 0))}
-            userAnswers={userAnswers}
-            candidates={candidatesData}
-            onReset={handleReset}
-            isPartial={Object.keys(userAnswers).length < questionPool.length}
-          />
-        )}
-      </main>
+      {step === 'intro' ? (
+        <main>
+          <Intro onStart={handleStart} />
+        </main>
+      ) : (
+        <>
+          <nav className="tabs">
+            <button
+              className={activeTab === 'quiz' ? 'active' : ''}
+              onClick={() => setActiveTab('quiz')}
+            >
+              Questionnaire
+            </button>
+            <button
+              className={activeTab === 'results' ? 'active' : ''}
+              onClick={() => setActiveTab('results')}
+            >
+              Résultats ({Object.keys(userAnswers).length})
+            </button>
+            <button
+              className={activeTab === 'transparency' ? 'active' : ''}
+              onClick={() => setActiveTab('transparency')}
+            >
+              Transparence
+            </button>
+          </nav>
+
+          <main>
+            {activeTab === 'quiz' && questionPool.length > 0 && (
+              <Questionnaire
+                question={questionPool[currentIdx]}
+                onAnswer={handleAnswer}
+                onViewResults={() => setActiveTab('results')}
+                progress={`${currentIdx + 1} / ${questionPool.length}`}
+              />
+            )}
+            {activeTab === 'results' && (
+              <Results
+                questions={questionPool.slice(0, currentIdx + (Object.keys(userAnswers).length > currentIdx ? 1 : 0))}
+                userAnswers={userAnswers}
+                weights={weights}
+                candidates={candidatesData}
+                onReset={handleReset}
+                isPartial={Object.keys(userAnswers).length < questionPool.length}
+              />
+            )}
+            {activeTab === 'transparency' && <Transparency />}
+          </main>
+        </>
+      )}
 
       <footer className="footer">
-        <p>Positions mises à jour en temps réel après chaque réponse.</p>
+        <p>
+          {step === 'intro'
+            ? "Application locale Rennes 2026 - Plateforme neutre et transparente"
+            : "Positions mises à jour en temps réel après chaque réponse."}
+        </p>
       </footer>
     </div>
   );

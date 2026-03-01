@@ -2,8 +2,10 @@ import React, { useState } from 'react';
 
 const Questionnaire = ({ question, onAnswer, onViewResults, progress }) => {
     const [showInfo, setShowInfo] = useState(false);
+    const [isPriority, setIsPriority] = useState(false);
 
     const toggleInfo = () => setShowInfo(!showInfo);
+    const togglePriority = () => setIsPriority(!isPriority);
 
     const options = [
         { label: "Très défavorable", value: -2, class: "very-bad" },
@@ -52,14 +54,26 @@ const Questionnaire = ({ question, onAnswer, onViewResults, progress }) => {
                     </div>
                 )}
 
+                <div className="weight-selector">
+                    <label className="priority-toggle">
+                        <input
+                            type="checkbox"
+                            checked={isPriority}
+                            onChange={togglePriority}
+                        />
+                        <span className="toggle-label">Prioriser ce thème (Double importance)</span>
+                    </label>
+                </div>
+
                 <div className="options-scale">
                     {options.map((opt) => (
                         <button
                             key={opt.value}
-                            className={`scale-btn ${opt.class}`}
+                            className={`scale-btn ${opt.class} ${isPriority ? 'priority-active' : ''}`}
                             onClick={() => {
                                 setShowInfo(false);
-                                onAnswer(question.id, opt.value);
+                                onAnswer(question.id, opt.value, isPriority ? 2 : 1);
+                                setIsPriority(false); // Reset for next question
                             }}
                         >
                             <div className="val">{opt.value > 0 ? `+${opt.value}` : opt.value}</div>
