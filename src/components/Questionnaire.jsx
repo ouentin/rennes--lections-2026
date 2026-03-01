@@ -67,18 +67,19 @@ const Questionnaire = ({ question, onAnswer, onViewResults, progress }) => {
 
                 <div className="options-scale">
                     {options.map((opt) => (
-                        <button
-                            key={opt.value}
-                            className={`scale-btn ${opt.class} ${isPriority ? 'priority-active' : ''}`}
-                            onClick={() => {
-                                setShowInfo(false);
-                                onAnswer(question.id, opt.value, isPriority ? 2 : 1);
-                                setIsPriority(false); // Reset for next question
-                            }}
-                        >
-                            <div className="val">{opt.value > 0 ? `+${opt.value}` : opt.value}</div>
+                        <div key={opt.value} className="scale-item">
+                            <button
+                                className={`scale-btn ${opt.class} ${isPriority ? 'priority-active' : ''}`}
+                                onClick={() => {
+                                    setShowInfo(false);
+                                    onAnswer(question.id, opt.value, isPriority ? 2 : 1);
+                                    setIsPriority(false); // Reset for next question
+                                }}
+                            >
+                                {opt.value > 0 ? `+${opt.value}` : opt.value}
+                            </button>
                             <div className="lbl">{opt.label}</div>
-                        </button>
+                        </div>
                     ))}
                 </div>
             </div>

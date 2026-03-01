@@ -153,34 +153,42 @@ button.secondary.small {
 }
 
 .options-scale {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 0.75rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
   margin: 2.5rem 0;
 }
 
-.scale-btn {
+.scale-item {
+  flex: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 1.25rem 0.5rem;
+  min-width: 0;
+}
+
+.scale-btn {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: white;
   border: 2px solid var(--border);
   color: var(--text);
-  border-radius: 0.75rem;
-}
-
-.scale-btn .val {
+  border-radius: 1rem;
   font-weight: 900;
   font-size: 1.5rem;
-  margin-bottom: 0.5rem;
+  transition: all 0.2s ease;
+  margin-bottom: 0.75rem;
 }
 
-.scale-btn .lbl {
-  font-size: 0.7rem;
+.lbl {
+  font-size: 0.8rem;
   font-weight: 600;
   text-align: center;
-  line-height: 1.1;
+  line-height: 1.2;
+  color: var(--text);
 }
 
 .scale-btn:hover {
@@ -462,4 +470,99 @@ td:first-child {
   border-radius: 0.5rem;
   margin-top: 2rem;
   color: #92400e;
+}
+
+/* Responsivité Mobile */
+@media (max-width: 600px) {
+  .container {
+    padding: 0.5rem 0.75rem 1.5rem;
+  }
+
+  .title-line-1 {
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+  }
+
+  .title-line-2 {
+    font-size: 2rem;
+  }
+
+  .app-header {
+    margin-bottom: 1.5rem;
+  }
+
+  .tabs {
+    gap: 0.25rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tabs button {
+    padding: 0.5rem 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .question-text {
+    font-size: 1.25rem !important;
+  }
+
+  /* Échelle de réponses sur mobile */
+  .options-scale {
+    gap: 0.5rem;
+    justify-content: space-between;
+  }
+
+  .scale-item {
+    gap: 0.4rem;
+  }
+
+  .scale-btn {
+    width: 100%;
+    max-width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto 0.25rem;
+  }
+
+  .lbl {
+    font-size: 0.65rem !important;
+    line-height: 1.1;
+    white-space: normal !important;
+    text-align: center;
+    word-break: break-word;
+    min-height: 2.2em;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+  }
+
+  /* Radar Chart */
+  .radar-container {
+    height: 300px !important;
+  }
+
+  /* Cartes candidats */
+  .candidate-card-header {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 0.5rem;
+  }
+
+  .percentage-badge {
+    font-size: 1.25rem !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .title-line-2 {
+    font-size: 1.75rem;
+  }
+
+  .tabs button {
+    padding: 0.4rem 0.5rem;
+    font-size: 0.75rem;
+  }
 }
