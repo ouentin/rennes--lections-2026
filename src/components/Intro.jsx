@@ -17,7 +17,7 @@ const Intro = ({ onStart }) => {
                 </p>
             </div>
             <p>
-                Le questionnaire comporte <strong>20 questions</strong> réparties sur différents thèmes :
+                Le questionnaire comporte <strong>plusieurs questions</strong> réparties sur différents thèmes :
                 logement, sécurité, mobilité, écologie, culture, gouvernance et social.
             </p>
             <div className="button-group">
